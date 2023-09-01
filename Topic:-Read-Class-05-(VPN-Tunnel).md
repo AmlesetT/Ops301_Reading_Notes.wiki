@@ -18,11 +18,11 @@ What is a Site-to-Site VPN?:
 (4) Explain the difference between the three types of VPNs.
 > The 3 different types of VPNS are:
 
-a. Remote Access VPNs - "A remote access VPN refers to a temporary connection set up between two or more users and a central location. In most cases, a remote access VPN is used to give each location access to a data center." This option is more feasible for telecommuters or those who remotely work from home or elsewhere to enable them access securely to their company's data.
+> a. Remote Access VPNs - "A remote access VPN refers to a temporary connection set up between two or more users and a central location. In most cases, a remote access VPN is used to give each location access to a data center." This option is more feasible for telecommuters or those who remotely work from home or elsewhere to enable them access securely to their company's data.
 
-b. Intranet-based site-to-site VPNs - "An intranet-based site-to-site VPN connects more than one local-area network (LAN) to form a wide-area network (WAN)." This is the option that creates a reliable private internet connection for everybody within the same company or network.
+> b. Intranet-based site-to-site VPNs - "An intranet-based site-to-site VPN connects more than one local-area network (LAN) to form a wide-area network (WAN)." This is the option that creates a reliable private internet connection for everybody within the same company or network.
 
-c. Extranet-based site-to-site VPNs - "Extranet-based site-to-site VPNs are often used by two or more different companies that want to share certain resources but keep others private." This option is typically used for when companies need to extend their data or access to an extended group of people (i.e. suppliers, customers, partners, etc.
+> c. Extranet-based site-to-site VPNs - "Extranet-based site-to-site VPNs are often used by two or more different companies that want to share certain resources but keep others private." This option is typically used for when companies need to extend their data or access to an extended group of people (i.e. suppliers, customers, partners, etc.
 
 
 Source Title: What is a Site-to-Site VPN?
