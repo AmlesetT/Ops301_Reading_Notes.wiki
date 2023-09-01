@@ -16,7 +16,9 @@ VirtualBox Network Settings Guide:
 > The 3 options of promiscuous mode are:
 
 > a. Deny - 'This is the default option which indicates that any traffic that is not meant for the virtual network adapter on the VM is hidden from the VM.'
+
 > b. Allow VMs - 'This option indicates that all traffic is hidden from the VM network adapter except the traffic transmitted to and from other VMs.'
+
 > c. Allow All - 'This option indicates that there are no restrictions in this mode. A VM network adapter can see all incoming and outgoing traffic.'
 
 (4) What is Port Forwarding?
