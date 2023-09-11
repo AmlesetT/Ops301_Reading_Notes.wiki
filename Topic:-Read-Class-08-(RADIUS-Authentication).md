@@ -15,6 +15,9 @@ Computer Network - AAA (Authentication, Authorization and Accounting):
 (3) What is the role of the NAS in the AAA implementation using an ACS server? Use a diagram.
 > The role of the NAS (Network Access Server) in the AAA implementation using an ACS server is to send the authentication requests to the ACS server. The server then takes that decision to enable or deny the user access to the network resource given the user-provided credentials.
 
+<img width="571" alt="Screen Shot 2023-09-11 at 12 24 31 AM" src="https://github.com/AmlesetT/Ops301_Reading_Notes/assets/139098353/e1d7e301-8cf3-4d1b-a53b-7603e589c0fd">
+
+[Above NAS diagram is from: https://www.certificationkits.com/cisco-certification/ccna-security-certification-topics/ccna-security-aaa-on-cisco-routers/ccna-security-aaa-overview/]
 
 RADIUS Concepts:
 
