@@ -27,6 +27,7 @@ RADIUS Concepts:
 (3) Research: What encryption algorithms does RADIUS use?
 > Per ChatGPT, RADIUS does not specifically use a particular encryption algorithm. However, it does rely on other protocols and mechanisms for securing data such as: Transport Layer Security (TLS), Message Digest Algorithm (MD5) and Secure Hash Algorithm (SHA), CHAP (Challenge-Handshake Authentication Protocol), PAP (Password Authentication Protocol), and EAP (Extensible Authentication Protocol).
 
+
 Source Title: Computer Network - AAA (Authentication, Authorization and Accounting)  &  RADIUS Concepts
 Source Link: https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/   &   https://archive.ph/27Y19
 
