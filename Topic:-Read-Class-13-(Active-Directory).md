@@ -2,7 +2,7 @@ Welcome to the Ops301_Reading_Notes wiki!
 
 Topic: Read Class 13 (Active Directory)
 
-This topic is ....
+This topic is important for organizations and businesses that need a centralized user to control and manage functions across an entire domain on a network.
 
 What is Active Directory?:
 
