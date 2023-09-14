@@ -15,7 +15,7 @@ That Time When Women Stopped Coding:
 Why diversity matters to your tech company:
 
 (1) When are diversity efforts most successful?
-> O
+> The article reports that "diversity efforts are most successful when they’re driven by a commitment from company leaders. And meaningful commitment requires leaders to understand why diversity matters" (from Why diversity matters to your tech company).
 
 (2) Why do diverse companies perform better?
 > A
