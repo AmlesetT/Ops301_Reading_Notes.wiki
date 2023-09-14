@@ -21,7 +21,7 @@ Why diversity matters to your tech company:
 > A
 
 (3) Give an example of how a diverse company can serve a diverse user base or vise-versa.
-> Understanding what and who your company can effect is pivotal in helping your business excel. Not only can you have better targeted messages/marketing for your audience but I honestly think this is the key in also keeping a loyal audience or customer base because you have built the necessary foundation for that. What works for one person may not work for the next person for different reasons, having a diverse company helps you see this and alter things as you go rather than when it's too late and an issue has occurred.
+> Understanding what and who your company can effect is pivotal in helping your business excel. Not only can you have better targeted messages/marketing for your audience but I honestly think this is the key in also keeping a loyal audience or customer base because you have built the necessary foundation for that. What works for one person may not work for the next person for different reasons, having a diverse company helps you see this and alter things as you go rather than when it's too late and an issue has occurred. Also a diverse user base can potentially produce better solutions and/or better ideas for a company or business. 
 
 Source Titles: That Time When Women Stopped Coding  &  Employee breakdown of key technology companies  &  Why diversity matters to your tech company
 Source Links: https://www.npr.org/sections/money/2014/10/21/357629765/when-women-stopped-coding  &  https://informationisbeautiful.net/visualizations/diversity-in-tech/  &  https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/
